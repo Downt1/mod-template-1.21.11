@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "mod",
+	"version": "${version}",
+	"name": "mod",
+	"description": "This is my first mod",
+	"authors": [
+		"Toontol"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/mod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.toontol.mod.Mod"
+		],
+		"fabric-datagen": [
+			"net.toontol.mod.ModDataGenerator"
+		],
+		"client": [
+			"net.toontol.mod.ModClient"
+		]
+	},
+	"mixins": [
+		"mod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
